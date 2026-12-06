@@ -1,0 +1,253 @@
+en	zh-CN	zh-TW	ja	ko	th	id	vi
+History	历史	歷史	履歴	기록
+Combat history	战斗历史	戰鬥歷史	戦闘履歴	전투 기록
+Search encounters	搜索战斗	搜尋戰鬥	戦闘を検索	전투 검색
+Refresh	刷新	重新整理	更新	새로고침
+Open file	打开文件	開啟檔案	ファイルを開く	파일 열기
+Export	导出	匯出	エクスポート	내보내기
+Delete	删除	刪除	削除	삭제
+Compare	对比	比較	比較	비교
+Start	开始	開始	開始	시작
+First break	首次击破	首次擊破	初回ブレイク	첫 브레이크
+Clear	通关	通關	クリア	클리어
+Range (s)	时间范围（秒）	時間範圍（秒）	時間範囲（秒）	시간 범위(초)
+Full range	完整时间	完整時間	全範囲	전체 범위
+Timeline	时间线	時間軸	タイムライン	타임라인
+Actions	动作	動作	アクション	행동
+Buffs	状态效果	狀態效果	バフ	버프
+Build	养成配置	養成配置	ビルド	빌드
+Totals	伤害统计	傷害統計	ダメージ集計	피해량 집계
+Filter events	筛选事件	篩選事件	イベントを絞り込み	이벤트 필터
+All players	所有玩家	所有玩家	全プレイヤー	모든 플레이어
+All targets	所有目标	所有目標	全対象	모든 대상
+Partial capture	采集不完整	擷取不完整	不完全な記録	부분 기록
+Partial capture · Refresh to read new events	采集不完整 · 刷新以读取新事件	擷取不完整 · 重新整理以讀取新事件	不完全な記録 · 更新して新しいイベントを表示	부분 기록 · 새로 고침으로 새 이벤트 읽기	การบันทึกไม่สมบูรณ์ · รีเฟรชเพื่ออ่านเหตุการณ์ใหม่	Perekaman tidak lengkap · Muat ulang untuk membaca peristiwa baru	Bản ghi chưa đầy đủ · Làm mới để đọc sự kiện mới
+Map {0}	地图 {0}	地圖 {0}	マップ {0}	지도 {0}	แผนที่ {0}	Peta {0}	Bản đồ {0}
+Observed	已观测	已觀測	観測済み	관측됨	ตรวจพบ	Teramati	Đã quan sát
+Open boundary	起止时间不完整	起訖時間不完整	開始または終了が未記録	시작 또는 종료 미기록	ไม่ทราบเวลาเริ่มหรือสิ้นสุด	Awal atau akhir tidak tercatat	Chưa ghi thời điểm bắt đầu hoặc kết thúc
+Execution packets unavailable	缺少动作执行数据	缺少動作執行資料	実行データなし	실행 데이터 없음
+Observed executions	已记录动作	已記錄動作	記録済みアクション	기록된 행동
+Unknown	未知	未知	不明	알 수 없음
+Full formation unavailable	缺少完整编队	缺少完整編隊	編成情報が不足	편성 정보 부족
+Party membership unavailable	缺少队伍成员信息	缺少隊伍成員資訊	パーティー情報なし	파티 정보 없음
+Build data unavailable	缺少养成数据	缺少養成資料	ビルド情報なし	빌드 데이터 없음
+No encounters found	找不到战斗记录	找不到戰鬥記錄	戦闘履歴がありません	전투 기록 없음
+History could not be saved	无法保存战斗历史	無法儲存戰鬥歷史	戦闘履歴を保存できません	전투 기록을 저장할 수 없음
+Delete this saved encounter?	删除这条战斗记录？	刪除這筆戰鬥記錄？	この戦闘履歴を削除しますか？	이 전투 기록을 삭제할까요?
+Encounter exported	已导出战斗记录	已匯出戰鬥記錄	戦闘履歴をエクスポートしました	전투 기록을 내보냈습니다
+Unsupported encounter file.	不支持的战斗记录文件。	不支援的戰鬥記錄檔。	未対応の戦闘履歴ファイルです。	지원하지 않는 전투 기록 파일입니다.
+Replay to resolve earlier buff IDs	重放封包记录以解析旧状态效果编号	重播封包記錄以解析舊狀態效果編號	リプレイで旧バフ ID を解決	재생으로 이전 버프 ID 확인
+Battle group clear	战斗组清除	戰鬥組清除	戦闘グループクリア	전투 그룹 클리어
+Observed minus official	记录伤害减去官方伤害	記錄傷害減去官方傷害	記録値と公式値の差	기록값에서 공식값을 뺀 차이
+Replay to correct earlier damage totals	重放封包记录以修正旧伤害统计	重播封包記錄以修正舊傷害統計	リプレイで旧ダメージ集計を修正	재생으로 이전 피해량 집계 수정
+Loading encounter…	正在加载战斗记录…	正在載入戰鬥記錄…	戦闘履歴を読み込み中…	전투 기록 불러오는 중…
+batch_estimate	战斗批次估算	戰鬥批次估算	バッチ推定値	배치 추정값
+Player	玩家	玩家	プレイヤー	플레이어	ผู้เล่น	Pemain	Người chơi
+Observed damage	记录伤害	記錄傷害	記録ダメージ	기록 피해량	ความเสียหายที่บันทึก	Kerusakan tercatat	Sát thương ghi nhận
+Boss damage	首领伤害	首領傷害	ボスへのダメージ	보스 피해	ความเสียหายต่อบอส	Kerusakan ke bos	Sát thương lên trùm
+Buff	增益	增益	バフ	버프	บัฟ	Buff	Hiệu ứng
+Character / Kibo	角色 / 奇波	角色 / 奇波	キャラクター / キボ	캐릭터 / 키보	ตัวละคร / คิโบ	Karakter / Kibo	Nhân vật / Kibo
+Coverage	记录范围	記錄範圍	記録範囲	기록 범위	ขอบเขตการบันทึก	Cakupan rekaman	Phạm vi ghi nhận
+Damage dealt	造成伤害	造成傷害	与ダメージ	준 피해	ความเสียหายที่ทำได้	Kerusakan diberikan	Sát thương gây ra
+Damage taken	受到伤害	受到傷害	被ダメージ	받은 피해	ความเสียหายที่ได้รับ	Kerusakan diterima	Sát thương nhận vào
+Damage to recipient	目标承受的伤害	目標承受的傷害	対象の被ダメージ	대상이 받은 피해	ความเสียหายที่เป้าหมายได้รับ	Kerusakan yang diterima target	Sát thương mục tiêu nhận vào
+Executions	施放次数	施放次數	発動回数	사용 횟수	จำนวนการใช้	Jumlah penggunaan	Số lần thi triển
+Healing	治疗量	治療量	回復量	치유량	ปริมาณการรักษา	Pemulihan	Lượng hồi phục
+Mean interval (s)	平均间隔（秒）	平均間隔（秒）	平均間隔（秒）	평균 간격 (초)	ช่วงเวลาเฉลี่ย (วินาที)	Jeda rata-rata (dtk)	Khoảng cách trung bình (giây)
+Peak stacks	最高层数	最高層數	最大スタック	최대 중첩	จำนวนสแต็กสูงสุด	Tumpukan tertinggi	Số tầng cao nhất
+Per Execution	每次施放伤害	每次施放傷害	発動あたりのダメージ	회당 피해	ความเสียหายต่อการใช้	Kerusakan per penggunaan	Sát thương mỗi lần thi triển
+Recipient	效果目标	效果目標	効果対象	효과 대상	เป้าหมายของเอฟเฟกต์	Penerima efek	Mục tiêu hiệu ứng
+Uptime	覆盖率	覆蓋率	稼働率	유지율	สัดส่วนเวลาที่มีผล	Persentase aktif	Tỷ lệ duy trì
+Official damage	官方伤害	官方傷害	公式ダメージ	공식 피해량	ความเสียหายทางการ	Kerusakan resmi	Sát thương chính thức
+Difference	差值	差值	差分	차이	ผลต่าง	Selisih	Chênh lệch
+Earlier builds	早期养成配置	先前養成配置	以前のビルド	이전 빌드	บิลด์ก่อนหน้า	Build sebelumnya	Bản dựng trước đó
+Level	等级	等級	レベル	레벨	เลเวล	Level	Cấp
+Level {0}	等级 {0}	等級 {0}	レベル {0}	레벨 {0}	เลเวล {0}	Level {0}	Cấp {0}
+Grade	叠加等级	疊加等級	重ね段階	중첩 단계	ขั้นซ้อน	Rank tumpukan	Cấp cộng dồn
+Rareness	品质	品質	品質	품질	คุณภาพ	Kualitas	Phẩm chất
+Unavailable	未记录	未記錄	未記録	기록 없음	ไม่ได้บันทึก	Tidak tercatat	Chưa ghi nhận
+No rareness bonus	无品质加成	無品質加成	品質ボーナスなし	품질 보너스 없음	ไม่มีโบนัสคุณภาพ	Tanpa bonus kualitas	Không có thưởng phẩm chất
+Unconfirmed	未确认	未確認	未確定	미확인	ยังไม่ยืนยัน	Belum terkonfirmasi	Chưa xác nhận
+Enhancement unconfirmed	强化未确认	強化未確認	強化レベル未確定	강화 레벨 미확인	ยังไม่ยืนยันขั้นเสริมพลัง	Penguatan belum terkonfirmasi	Chưa xác nhận cường hóa
+Enhancement matched from recorded stats	强化等级由已记录属性推算	強化等級由已記錄屬性推算	記録したステータスから強化レベルを照合	기록된 능력치로 강화 레벨 확인	เทียบขั้นเสริมพลังจากค่าสถานะที่บันทึก	Cocokkan penguatan dari statistik tercatat	Đối chiếu cường hóa từ chỉ số đã ghi
+Matching enhancement and rareness	与属性匹配的强化等级和品质	與屬性配對的強化等級和品質	ステータスに合う強化レベルと品質	능력치에 일치하는 강화 레벨과 품질	ขั้นเสริมพลังและคุณภาพที่ตรงกับค่าสถานะ	Penguatan dan kualitas yang cocok dengan statistik	Cấp cường hóa và phẩm chất khớp với chỉ số
+Progression matched from recorded stats	根据已记录的战斗数据匹配等级	根據已記錄的戰鬥資料配對等級	記録した戦闘データから段階を照合	기록된 전투 데이터로 성장 단계 식별	จับคู่ระดับจากข้อมูลการต่อสู้ที่บันทึกไว้	Progres dicocokkan dari data pertarungan	Tiến độ được đối chiếu từ dữ liệu chiến đấu
+Ascension rank	进阶	進階	突破段階	돌파 단계	ขั้นเลื่อนระดับ	Tingkat kenaikan	Bậc đột phá
+Attunement	定弦	定弦	調弦	조율	การปรับจูน	Penalaan	Định huyền
+Star Gifts	星赐	星賜	星祝	별의 축복	พรแห่งดวงดาว	Anugerah Bintang	Ân ban sao
+Soul Essence	灵子	靈子	アニマ	아니마	แก่นวิญญาณ	Esensi Jiwa	Linh tử
+Equipment	装备	裝備	装備	장비	อุปกรณ์	Perlengkapan	Trang bị
+Equipment details were not captured	本场未记录装备详情	本場未記錄裝備詳情	この戦闘の装備詳細は未記録	이 전투의 장비 상세 정보 미기록	ไม่ได้บันทึกรายละเอียดอุปกรณ์ในการต่อสู้นี้	Detail perlengkapan tidak terekam dalam pertarungan ini	Chưa ghi chi tiết trang bị trong trận này
+Recorded equipment stats	记录的装备属性	記錄的裝備屬性	記録された装備ステータス	기록된 장비 능력치	ค่าสถานะอุปกรณ์ที่บันทึกไว้	Atribut perlengkapan yang terekam	Chỉ số trang bị đã ghi
+Waiting for equipment inventory. Sign in with Damage Counter enabled.	等待装备背包同步。请在开启伤害统计后登录游戏。	等待裝備背包同步。請在開啟傷害統計後登入遊戲。	装備一覧の同期を待機中です。DPSメーターを有効にしてログインしてください。	장비 목록 동기화 대기 중입니다. DPS 미터를 켠 상태로 로그인하세요.	กำลังรอรายการอุปกรณ์ เข้าสู่ระบบขณะเปิดตัวนับความเสียหาย	Menunggu inventaris perlengkapan. Masuk dengan Penghitung Kerusakan aktif.	Đang chờ túi trang bị. Hãy đăng nhập khi đã bật bộ đếm sát thương.
+Equipment inventory received during this capture.	本次捕获已收到装备背包数据。	本次擷取已收到裝備背包資料。	今回の記録で装備一覧を受信しました。	이번 캡처에서 장비 목록을 받았습니다.	ได้รับรายการอุปกรณ์ระหว่างการบันทึกนี้	Inventaris perlengkapan diterima dalam rekaman ini.	Đã nhận túi trang bị trong phiên ghi này.
+Equipment slot	装备部位	裝備部位	装備部位	장비 부위	ช่องอุปกรณ์	Slot perlengkapan	Vị trí trang bị
+Weapon	武器	武器	武器	무기	อาวุธ	Senjata	Vũ khí
+Top	上装	上裝	トップス	상의	เสื้อ	Atasan	Áo
+Bottom	下装	下裝	ボトムス	하의	กางเกง	Bawahan	Quần
+Head accessory	头饰	頭飾	ヘッド	머리 장식	เครื่องประดับศีรษะ	Aksesori kepala	Phụ kiện đầu
+Wrist accessory	腕饰	腕飾	腕飾り	손목 장식	เครื่องประดับข้อมือ	Aksesori pergelangan tangan	Phụ kiện cổ tay
+Item tier	装备档次	裝備檔次	装備ランク	장비 등급	ระดับอุปกรณ์	Tingkat perlengkapan	Bậc trang bị
+Equipment set	装备套装	裝備套裝	装備セット	장비 세트	ชุดอุปกรณ์	Set perlengkapan	Bộ trang bị
+Set bonuses	套装加成	套裝加成	セット効果	세트 효과	โบนัสชุด	Bonus set	Hiệu ứng bộ
+{0}-piece bonus	{0} 件套效果	{0} 件套效果	{0} 点セット効果	{0}세트 효과	โบนัสชุด {0} ชิ้น	Bonus {0} bagian	Hiệu ứng bộ {0} món
+Enhancement level	强化等级	強化等級	強化レベル	강화 레벨	เลเวลเสริมพลัง	Level penguatan	Cấp cường hóa
+Maximum enhancement level	强化等级上限	強化等級上限	最大強化レベル	최대 강화 레벨	เลเวลเสริมพลังสูงสุด	Level penguatan maksimum	Cấp cường hóa tối đa
+Equipment stats from catalog	装备图鉴属性	裝備圖鑑屬性	装備図鑑のステータス	장비 도감 능력치	ค่าสถานะจากสารานุกรมอุปกรณ์	Atribut katalog perlengkapan	Chỉ số từ danh mục trang bị
+Base equipment stats	装备基础属性	裝備基礎屬性	装備の基礎ステータス	장비 기본 능력치	ค่าสถานะพื้นฐานของอุปกรณ์	Atribut dasar perlengkapan	Chỉ số trang bị cơ bản
+Slot {0}	槽位 {0}	欄位 {0}	スロット {0}	슬롯 {0}	ช่อง {0}	Slot {0}	Ô {0}
+Empty slot	未装备	未裝備	未装備	미장착	ช่องว่าง	Slot kosong	Ô trống
+Equipped item	已装备的物品	已裝備的物品	装備中のアイテム	장착 중인 아이템	ไอเทมที่สวมใส่	Item terpasang	Vật phẩm đang trang bị
+{0} equipped	已装备 {0} 项	已裝備 {0} 項	{0} 件装備中	{0}개 장착	สวมใส่ {0} รายการ	{0} terpasang	Đã trang bị {0}
+{0} recorded	已记录 {0} 项	已記錄 {0} 項	{0} 件記録済み	{0}개 기록	บันทึก {0} รายการ	{0} tercatat	Đã ghi {0}
+{0} names unavailable	{0} 项名称未知	{0} 項名稱未知	名称不明 {0} 件	이름을 알 수 없는 항목 {0}개
+Some equipment details were unavailable	缺少部分装备详情	缺少部分裝備詳情	一部の装備詳細を取得できませんでした	일부 장비 정보 없음
+Item details unavailable	缺少物品详情	缺少物品詳情	アイテム詳細なし	아이템 상세 정보 없음
+Recorded stats	已记录属性	已記錄屬性	記録済みステータス	기록된 능력치	ค่าสถานะที่บันทึกไว้	Statistik terekam	Chỉ số đã ghi
+Matched from recorded stats	根据已记录属性匹配	根據已記錄屬性配對	記録されたステータスから照合	기록된 능력치로 식별	จับคู่จากค่าสถานะที่บันทึกไว้	Dicocokkan dari statistik terekam	Đối chiếu từ chỉ số đã ghi
+Possible catalog matches	可能的装备	可能的裝備	該当する可能性のある装備	일치할 수 있는 장비	อุปกรณ์ที่อาจตรงกัน	Kemungkinan perlengkapan	Trang bị có thể phù hợp
+Expand build	展开配置	展開配置	ビルドを展開	빌드 펼치기	ขยายบิลด์	Buka build	Mở cấu hình
+Collapse build	收起配置	收合配置	ビルドを折りたたむ	빌드 접기	ย่อบิลด์	Tutup build	Thu gọn cấu hình
+Combat attributes	战斗属性	戰鬥屬性	戦闘ステータス	전투 능력치	ค่าพลังการต่อสู้	Atribut tempur	Thuộc tính chiến đấu
+Total attributes	总属性	總屬性	合計ステータス	총 능력치	ค่าสถานะรวม	Total atribut	Tổng chỉ số
+Total attributes unavailable	未记录完整属性	未記錄完整屬性	合計ステータス未記録	총 능력치 미기록	ไม่มีข้อมูลค่าสถานะรวม	Total atribut belum terekam	Chưa ghi tổng chỉ số
+Attribute contributions	属性来源	屬性來源	ステータスの内訳	능력치 출처	แหล่งที่มาของค่าสถานะ	Sumber atribut	Nguồn chỉ số
+Attack	攻击	攻擊	攻撃	공격력	พลังโจมตี	Serangan	Tấn công
+Defense	防御	防禦	防御	방어력	พลังป้องกัน	Pertahanan	Phòng thủ
+HP	生命	生命	HP	HP	พลังชีวิต	HP	HP
+Crit rate	暴击率	暴擊率	会心率	치명타 확률	อัตราคริติคอล	Peluang kritis	Tỷ lệ bạo kích
+Crit damage	暴击伤害	暴擊傷害	会心ダメージ	치명타 피해	ความเสียหายคริติคอล	Kerusakan kritis	Sát thương bạo kích
+Damage bonus	伤害增幅	傷害增幅	ダメージ増幅	피해 증가	โบนัสความเสียหาย	Bonus kerusakan	Tăng sát thương
+Cooldown reduction	冷却缩减	冷卻縮減	クールタイム短縮	재사용 대기시간 감소	ลดคูลดาวน์	Pengurangan cooldown	Giảm hồi chiêu
+Base attributes	基础属性	基礎屬性	基礎ステータス	기본 능력치
+Main attributes	主属性	主屬性	メインステータス	주 능력치
+Bonus attributes	额外属性	額外屬性	追加ステータス	추가 능력치
+Soul Essence bonuses	灵子加成	靈子加成	アニマボーナス	아니마 보너스
+Equipment bonuses	装备加成	裝備加成	装備ボーナス	장비 보너스
+World buffs	世界加成	世界加成	ワールドバフ	월드 버프
+Gene bonuses	因子加成	因子加成	因子ボーナス	인자 보너스
+Elemental bonuses	属性加成	屬性加成	元素ボーナス	원소 보너스
+Global bonuses	全局加成	全局加成	全体ボーナス	전체 보너스
+Attunement bonuses	定弦加成	定弦加成	調弦ボーナス	조율 보너스
+Kibo affinity bonuses	奇波好感加成	奇波好感加成	キボの好感度ボーナス	키보 호감도 보너스
+Home totem bonuses	家园图腾加成	家園圖騰加成	ホームトーテムボーナス	홈 토템 보너스
+Recorded skill levels	已记录的技能等级	已記錄的技能等級	記録されたスキルレベル	기록된 스킬 레벨
+Skills	技能	技能	スキル	스킬	สกิล	Skill	Kỹ năng
+Genes	因子	因子	因子	인자	ยีน	Gen	Nhân tố
+Innate talents	先天天赋	先天天賦	先天の特性	선천 특성
+Character data unavailable	缺少角色数据	缺少角色資料	キャラクターデータなし	캐릭터 정보 없음
+Kibo data unavailable	缺少奇波数据	缺少奇波資料	キボのデータなし	키보 정보 없음
+Diagnostics	诊断数据	診斷資料	診断データ	진단 데이터	ข้อมูลวินิจฉัย	Data diagnostik	Dữ liệu chẩn đoán
+Character progression shown as 定弦 in the mainland client.	角色的定弦进度。	角色的定弦進度。	キャラクターの調弦段階です。	캐릭터의 조율 단계입니다.
+Kibo identifier supplied by the game.	游戏提供的奇波标识。	遊戲提供的奇波識別碼。	ゲームが取得したキボの識別子です。	게임에서 제공한 키보 식별자입니다.
+Identifier of the equipped Soul Essence instance.	所装备灵子的实例标识。	所裝備靈子的實例識別碼。	装備中のアニマ個体の識別子です。	장착 중인 아니마 인스턴스 식별자입니다.
+Identifiers of the equipped items, in slot order.	按槽位顺序排列的已装备物品标识。	依欄位順序排列的已裝備物品識別碼。	装備中のアイテムのスロット順の識別子です。	장착 슬롯 순서의 아이템 식별자입니다.
+Identifiers of the equipped Star Gifts.	已装备的星赐标识。	已裝備的星賜識別碼。	装備中の星祝の識別子です。	장착 중인 별의 축복 식별자입니다.
+Raw attribute contributions grouped by game system.	按游戏系统分组的原始属性加成。	按遊戲系統分組的原始屬性加成。	ゲームシステム別のステータス加算値です。	게임 시스템별 원본 능력치 증가량입니다.
+Raw value before applying the game’s display units.	换算为游戏显示单位前的原始值。	換算為遊戲顯示單位前的原始值。	ゲームの表示単位に変換する前の値です。	게임 표시 단위로 변환하기 전의 값입니다.
+Damage ranking	伤害排行	傷害排名	ダメージ順位	피해량 순위	อันดับความเสียหาย	Peringkat damage	Xếp hạng sát thương
+Close DPS overlay	关闭 DPS 浮窗	關閉 DPS 浮窗	DPS オーバーレイを閉じる	DPS 오버레이 닫기	ปิดหน้าต่าง DPS	Tutup overlay DPS	Đóng lớp phủ DPS
+Previous encounter	上一场战斗	上一場戰鬥	前の戦闘	이전 전투	การต่อสู้ก่อนหน้า	Pertempuran sebelumnya	Trận trước
+Next encounter	下一场战斗	下一場戰鬥	次の戦闘	다음 전투	การต่อสู้ถัดไป	Pertempuran berikutnya	Trận sau
+Previous	上一场	上一場	前へ	이전	ก่อนหน้า	Sebelumnya	Trước
+Next	下一场	下一場	次へ	다음	ถัดไป	Berikutnya	Sau
+Event log	事件记录	事件記錄	イベントログ	이벤트 로그	บันทึกเหตุการณ์	Log peristiwa	Nhật ký sự kiện
+Seconds	秒数	秒數	秒	초	วินาที	Detik	Giây
+Event	事件	事件	イベント	이벤트	เหตุการณ์	Peristiwa	Sự kiện
+Amount	数值	數值	数値	수치	จำนวน	Jumlah	Giá trị
+On field	在场	在場	出場中	필드 위	อยู่ในสนาม	Di medan	Trên sân
+Off field	后台	後台	控え	필드 밖	อยู่นอกสนาม	Di luar medan	Ngoài sân
+Packet	封包	封包	パケット	패킷	แพ็กเก็ต	Paket	Gói tin
+action	施放	施放	発動	행동	ใช้สกิล	Aksi	Thi triển
+action_stop	中止	中止	中断	중단	ยกเลิก	Interupsi	Gián đoạn
+action_echo	施放确认	施放確認	発動確認	행동 확인	ยืนยันการใช้สกิล	Konfirmasi aksi	Xác nhận thi triển
+stop_echo	中止确认	中止確認	中断確認	중단 확인	ยืนยันการยกเลิก	Konfirmasi interupsi	Xác nhận gián đoạn
+hit	命中	命中	命中	적중	โจมตีโดน	Hit	Đòn trúng
+zero_hit	零伤害命中	零傷害命中	ダメージなし	피해 없는 적중	โจมตีโดนแต่ไม่มีความเสียหาย	Hit tanpa kerusakan	Đòn trúng không gây sát thương
+heal	治疗	治療	回復	치유	รักษา	Pemulihan	Hồi phục
+buff	状态效果	狀態效果	ステータス効果	상태 효과	สถานะ	Efek status	Hiệu ứng
+buff_baseline	初始状态效果	初始狀態效果	開始時のステータス効果	시작 시 상태 효과	สถานะเริ่มต้น	Efek status awal	Hiệu ứng lúc bắt đầu
+BuffOpe_Add	获得	獲得	付与	적용	ได้รับ	Terapkan	Nhận
+BuffOpe_Del	移除	移除	解除	해제	ลบ	Hapus	Gỡ bỏ
+BuffOpe_Chg	更新	更新	更新	갱신	อัปเดต	Perbarui	Cập nhật
+gap	捕获缺口	擷取缺口	記録の欠落	캡처 누락	ข้อมูลบันทึกขาดหาย	Celah rekaman	Thiếu dữ liệu ghi
+swap	切换角色	切換角色	キャラクター交代	캐릭터 교체	สลับตัวละคร	Ganti karakter	Đổi nhân vật
+confirmation	命中确认	命中確認	命中確認	적중 확인	ยืนยันการโจมตีโดน	Konfirmasi hit	Xác nhận đòn trúng
+clear	战斗通关	戰鬥通關	クリア	클리어	ผ่านการต่อสู้	Pertarungan selesai	Hoàn thành trận
+official	游戏结算	遊戲結算	ゲーム内集計	게임 내 결과	ผลสรุปในเกม	Hasil dalam game	Kết quả trong game
+death	阵亡	陣亡	戦闘不能	전투 불능	ล้มลง	Tumbang	Gục ngã
+Overview	概览	概覽	概要	개요	ภาพรวม	Ringkasan	Tổng quan
+Build details	配置详情	配置詳情	ビルド詳細	빌드 상세	รายละเอียดบิลด์	Detail build	Chi tiết cấu hình
+Recorded build	已记录的配置	已記錄的配置	記録されたビルド	기록된 빌드	บิลด์ที่บันทึกไว้	Build yang terekam	Cấu hình đã ghi
+Player timeline	玩家时间线	玩家時間軸	プレイヤーのタイムライン	플레이어 타임라인	ไทม์ไลน์ผู้เล่น	Lini masa pemain	Dòng thời gian người chơi
+Time scale (×)	时间缩放（倍）	時間縮放（倍）	時間倍率（×）	시간 배율 (×)	อัตราขยายเวลา (×)	Skala waktu (×)	Tỷ lệ thời gian (×)
+Scroll timeline	水平滚动时间线	水平捲動時間軸	タイムラインを横にスクロール	타임라인 가로 스크롤	เลื่อนไทม์ไลน์แนวนอน	Gulir lini masa secara horizontal	Cuộn dòng thời gian theo chiều ngang
+Character {0}	角色 {0}	角色 {0}	キャラクター {0}	캐릭터 {0}	ตัวละคร {0}	Karakter {0}	Nhân vật {0}
+Kibo {0}	奇波 {0}	奇波 {0}	キボ {0}	키보 {0}	คิโบ {0}	Kibo {0}	Kibo {0}
+Combat attributes unavailable	未记录战斗属性	未記錄戰鬥屬性	戦闘ステータス未記録	전투 능력치 미기록	ไม่มีข้อมูลค่าสถานะการต่อสู้	Atribut tempur belum terekam	Chưa ghi chỉ số chiến đấu
+Buff uptime	增益持续时间	增益持續時間	バフ継続時間	버프 지속 시간	ระยะเวลาบัฟ	Durasi buff	Thời gian hiệu ứng
+All timed buffs	所有限时增益	所有限時增益	すべての時間制バフ	모든 시간제 버프	บัฟชั่วคราวทั้งหมด	Semua buff berdurasi	Tất cả hiệu ứng có thời hạn
+Buffs at execution	施放时的增益	施放時的增益	発動時のバフ	사용 시 적용 중인 버프	บัฟขณะใช้	Buff saat aksi	Hiệu ứng khi thi triển
+Buffs at first execution	首次施放时的增益	首次施放時的增益	最初の発動時のバフ	첫 사용 시 적용 중인 버프	บัฟขณะใช้ครั้งแรก	Buff saat aksi pertama	Hiệu ứng khi thi triển lần đầu
+Drag to zoom	拖动可放大	拖曳可放大	ドラッグで拡大	드래그하여 확대	ลากเพื่อซูม	Seret untuk memperbesar	Kéo để phóng to
+No player activity in this range	此范围内没有玩家活动	此範圍內沒有玩家活動	この範囲にプレイヤーの記録がありません	이 범위에 플레이어 활동이 없습니다	ไม่มีกิจกรรมผู้เล่นในช่วงนี้	Tidak ada aktivitas pemain dalam rentang ini	Không có hoạt động trong khoảng này
+{0} actions	{0} 个动作	{0} 個動作	{0} 回のアクション	행동 {0}회	{0} การกระทำ	{0} aksi	{0} hành động
+{0} more	另有 {0} 项	另有 {0} 項	ほか {0} 件	외 {0}개	อีก {0} รายการ	{0} lainnya	Còn {0} mục
+{0} stacks	{0} 层	{0} 層	{0} スタック	{0}중첩	{0} สแต็ก	{0} tumpukan	{0} tầng
+Buff {0}	增益 {0}	增益 {0}	バフ {0}	버프 {0}	บัฟ {0}	Buff {0}	Hiệu ứng {0}
+Lv. {0}	Lv. {0}	Lv. {0}	Lv. {0}	Lv. {0}	Lv. {0}	Lv. {0}	Lv. {0}
+Details	详情	詳細資料	詳細	상세	รายละเอียด	Rincian	Chi tiết
+Show damage details	显示伤害详情	顯示傷害詳細資料	ダメージの詳細を表示	피해량 상세 보기	แสดงรายละเอียดความเสียหาย	Tampilkan rincian damage	Hiện chi tiết sát thương
+Azur Promilia Damage Counter	星原 DPS 统计	星原 DPS 統計	プロミリア DPS メーター	아주르 DPS 미터	มิเตอร์ DPS Azur	Pengukur DPS Azur	Đồng hồ DPS Azur
+REPLAY	回放	重播	リプレイ	리플레이	เล่นย้อนหลัง	REKAMAN	PHÁT LẠI
+LIVE	实时	即時	ライブ	실시간	สด	LANGSUNG	TRỰC TIẾP
+INPUT ERROR	输入错误	輸入錯誤	入力エラー	입력 오류	ข้อผิดพลาดข้อมูลเข้า	GALAT MASUKAN	LỖI ĐẦU VÀO
+STOPPED	已停止	已停止	停止	중지됨	หยุดแล้ว	DIHENTIKAN	ĐÃ DỪNG
+COMPLETE	已完成	已完成	完了	완료	เสร็จแล้ว	SELESAI	HOÀN TẤT
+Encounter {0}	战斗 {0}	戰鬥 {0}	戦闘 {0}	전투 {0}	การต่อสู้ {0}	Pertempuran {0}	Trận {0}
+Damage by source and action	按来源和动作显示伤害	依來源和動作顯示傷害	発生源とアクション別のダメージ	출처 및 행동별 피해량	ความเสียหายแยกตามแหล่งและการกระทำ	Damage berdasarkan sumber dan aksi	Sát thương theo nguồn và hành động
+Source	来源	來源	発生源	출처	แหล่งที่มา	Sumber	Nguồn
+Action	动作	動作	アクション	행동	การกระทำ	Aksi	Hành động
+Target	目标	目標	対象	대상	เป้าหมาย	Target	Mục tiêu
+Damage	伤害	傷害	ダメージ	피해량	ความเสียหาย	Damage	Sát thương
+Hits	命中	命中	ヒット数	적중 횟수	จำนวนครั้งที่โดน	Jumlah hit	Số lần trúng
+Source total	来源合计	來源合計	発生源の合計	출처 합계	รวมตามแหล่ง	Total sumber	Tổng theo nguồn
+Damage Meter	伤害统计	傷害統計	ダメージメーター	피해량 미터	มิเตอร์ความเสียหาย	Pengukur damage	Đồng hồ sát thương
+OBSERVED TIME	观测时长	觀測時間	計測時間	측정 시간	เวลาที่วัด	WAKTU PANTAU	THỜI GIAN ĐO
+TOTAL DPS	总 DPS	總 DPS	合計 DPS	총 DPS	DPS รวม	DPS TOTAL	TỔNG DPS
+TOTAL DAMAGE	总伤害	總傷害	合計ダメージ	총 피해량	ความเสียหายรวม	DAMAGE TOTAL	TỔNG SÁT THƯƠNG
+PLAYER	玩家	玩家	プレイヤー	플레이어	ผู้เล่น	PEMAIN	NGƯỜI CHƠI
+DAMAGE	伤害	傷害	ダメージ	피해량	ความเสียหาย	DAMAGE	SÁT THƯƠNG
+SHARE	占比	占比	割合	비율	สัดส่วน	PORSI	TỶ LỆ
+The parser could not read the input.	解析器无法读取输入。	解析器無法讀取輸入。	解析ツールが入力を読み込めませんでした。	분석기가 입력을 읽지 못했습니다.	ตัววิเคราะห์อ่านข้อมูลเข้าไม่ได้	Penganalisis tidak dapat membaca masukan.	Trình phân tích không đọc được đầu vào.
+No player damage recorded.	未记录到玩家伤害。	未記錄到玩家傷害。	プレイヤーのダメージ記録がありません。	기록된 플레이어 피해량이 없습니다.	ไม่มีข้อมูลความเสียหายของผู้เล่น	Belum ada damage pemain yang tercatat.	Chưa ghi nhận sát thương của người chơi.
+Waiting for player damage…	正在等待玩家伤害数据…	正在等待玩家傷害資料…	プレイヤーのダメージを待機中…	플레이어 피해량 대기 중…	กำลังรอข้อมูลความเสียหายของผู้เล่น…	Menunggu damage pemain…	Đang chờ sát thương của người chơi…
+No encounter	暂无战斗	尚無戰鬥	戦闘なし	전투 없음	ยังไม่มีการต่อสู้	Belum ada pertempuran	Chưa có trận đấu
+Incomplete capture	捕获不完整	擷取不完整	キャプチャが不完全です	불완전한 캡처	ข้อมูลที่จับได้ไม่ครบ	Tangkapan tidak lengkap	Dữ liệu thu thập chưa đầy đủ
+In progress	进行中	進行中	進行中	진행 중	กำลังดำเนินการ	Sedang berlangsung	Đang diễn ra
+Map change	切换地图	切換地圖	マップ移動	지도 변경	เปลี่ยนแผนที่	Peta berubah	Đổi bản đồ
+Out of combat	脱离战斗	脫離戰鬥	戦闘離脱	전투 종료	ออกจากการต่อสู้	Keluar dari pertempuran	Thoát giao chiến
+Combo ended	连击结束	連擊結束	コンボ終了	콤보 종료	คอมโบสิ้นสุด	Kombo berakhir	Kết thúc chuỗi đòn
+Combat idle	战斗无活动	戰鬥無活動	戦闘の動きなし	전투 활동 없음	ไม่มีการต่อสู้	Pertempuran tidak aktif	Trận đấu không có hoạt động
+Input ended	输入结束	輸入結束	入力終了	입력 종료	ข้อมูลเข้าสิ้นสุด	Masukan berakhir	Đã hết dữ liệu đầu vào
+Capture gap	捕获数据中断	擷取資料中斷	キャプチャデータ欠落	캡처 데이터 누락	ข้อมูลขาดช่วง	Jeda tangkapan	Gián đoạn thu thập
+Unknown source	未知来源	未知來源	発生源不明	알 수 없는 출처	ไม่ทราบแหล่งที่มา	Sumber tak dikenal	Không rõ nguồn
+Unnamed player	未命名玩家	未命名玩家	名前不明のプレイヤー	이름 없는 플레이어	ผู้เล่นไม่ทราบชื่อ	Pemain tanpa nama	Người chơi chưa rõ tên
+Unknown action	未知动作	未知動作	アクション不明	알 수 없는 행동	ไม่ทราบการกระทำ	Aksi tak dikenal	Không rõ hành động
+Kibo skill preparation	奇波技能准备	奇波技能準備	キボスキル準備	키보 스킬 준비	เตรียมใช้สกิลคิโบ	Persiapan skill Kibo	Chuẩn bị kỹ năng Kibo
+Unknown target	未知目标	未知目標	対象不明	알 수 없는 대상	ไม่ทราบเป้าหมาย	Target tak dikenal	Không rõ mục tiêu
+You	自己	自己	自分	나	คุณ	Anda	Bạn
+Character	角色	角色	キャラクター	캐릭터	ตัวละคร	Karakter	Nhân vật
+Kibo	奇波	奇波	キボ	키보	Kibo	Kibo	Kibo
+Neutral	无属性	無屬性	無属性	무속성	ไร้ธาตุ	Tanpa elemen	Vô thuộc tính
+Fire	火属性	火屬性	火属性	불 속성	ธาตุไฟ	Elemen api	Hệ hỏa
+Wind	风属性	風屬性	風属性	바람 속성	ธาตุลม	Elemen angin	Hệ phong
+Earth	地属性	地屬性	地属性	땅 속성	ธาตุดิน	Elemen tanah	Hệ thổ
+Wood	木属性	木屬性	木属性	나무 속성	ธาตุไม้	Elemen kayu	Hệ mộc
+Ice	冰属性	冰屬性	氷属性	얼음 속성	ธาตุน้ำแข็ง	Elemen es	Hệ băng
+Water	水属性	水屬性	水属性	물 속성	ธาตุน้ำ	Elemen air	Hệ thủy
+Lightning	雷属性	雷屬性	雷属性	번개 속성	ธาตุสายฟ้า	Elemen petir	Hệ lôi
+Light	光属性	光屬性	光属性	빛 속성	ธาตุแสง	Elemen cahaya	Hệ quang
+Dark	暗属性	暗屬性	闇属性	어둠 속성	ธาตุมืด	Elemen gelap	Hệ ám
+Enemy	敌人	敵人	敵	적	ศัตรู	Musuh	Kẻ địch
+Summon	召唤物	召喚物	召喚体	소환체	สิ่งอัญเชิญ	Makhluk panggilan	Vật triệu hồi
