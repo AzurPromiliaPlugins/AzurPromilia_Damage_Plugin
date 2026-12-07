@@ -2,49 +2,19 @@
 
 **English (US)** · [简体中文](README.zh-CN.md)
 
+## Description
+
+Damage Counter is a plugin for the Azur Promilia Plugin Platform. The overlay ranks players by damage and groups each player's characters, Kibos and identified summons into one row. Saved encounters let you review builds, action timing and buff coverage.
+
 [Build screenshot](docs/images/build-overview.png) · [Timeline screenshot](docs/images/combat-timeline.png)
 
-## Install and build
-
-Requires the Azur Promilia Packet Parser and its managed plugin manifest ABI version 1. Compare the plugin Windows ZIP with its `SHA256SUMS`. For a trusted download, run `Unblock-File -LiteralPath .\AzurPromilia_Damage_Plugin-<version>-win-x64.zip` before extraction so .NET can load the installed DLL. Copy `AzurPromilia_Damage_Plugin.dll` into the parser's `plugins` directory, or select it with **Add DLL…** in the parser. Enable it before opening a replay or starting capture.
-
-To build on Windows x64 with the .NET Framework 4.x compiler, run the following from the repository root.
-
-```powershell
-.\build_plugin.ps1
-python -B .\release\package.py
-```
-
-The first command writes the DLL to `dist/`. Use `-DistributionDirectory` to choose the actual output folder. The second creates matching source and Windows ZIPs and their checksums under `dist/releases/<version>/`. Press **Stop** and close any plugin windows that hold the installed DLL before replacing it.
-
-The build uses the in-tree snapshots of the AGPL plugin manifest and localization code. The parser repo owns the manifest contract. Update the snapshot for new SDK features and test the DLL against a compatible parser. The plugin and its build require no sibling checkout.
-
-## Test with the parser
-
-Clone the Parser repo beside this repository, or set `AZUR_PARSER_SOURCE` to its source directory containing `analyze_capture.py`. Use the pinned Protobuf version in that source directory's `requirements.txt`.
-
-```powershell
-$env:AZUR_PARSER_SOURCE = (Resolve-Path ..\AzurPromilia_PacketParser).Path
-python -m pip install -r (Join-Path $env:AZUR_PARSER_SOURCE 'requirements.txt')
-python -B -m unittest discover -s .\tests
-```
-
-## Usage
-
-`AzurPromilia_Damage_Plugin.dll` contains the overlay, encounter model, name catalog and
-directional packet declarations. Command-line
-replays emit JSON summaries by default. Close the overlay to dismiss it and
-uncheck and recheck the plugin to open a new window.
-
 The meter closes encounters on combat exits and map transitions. It uses a
-12-second damage gap when combat-state coverage is unavailable. It groups
-characters, Kibos and identified summons by player account. The overlay ranks
-players and totals their damage. Select a row and click **Details** to see
-sources, actions and targets, including enemies. The arrow buttons show
-up to 32 encounters from the current session. **History** opens the saved archive
-and starts on the selected encounter when it is available.
+12-second damage gap when combat-state coverage is unavailable. When a target
+has server damage notices, the meter counts those hits and keeps the battle-batch
+observations as estimates. Targets without server notices use the battle-batch
+damage.
 
-## Saved encounters
+### Saved encounters
 
 - **Build** opens with a collapsed card for each player. Click a player to view
   their character and Kibo totals. Portrait badges show each unit's elements.
@@ -60,15 +30,12 @@ and starts on the selected encounter when it is available.
   Soul Essence and other sources appear in their own groups when recorded.
   The five regular equipment slots display their attributes. Click a slot to see
   the full list. When a captured item ID is available, the embedded catalog can
-  supply the base attributes. Run `python build_damage_catalog.py --build-equipment`
-  to refresh the catalog from the pinned client tables.
-  Expand **Diagnostics** for the original packet fields and identifiers.
+  supply the base attributes. Expand **Diagnostics** for the original packet
+  fields and identifiers.
 
   ![Build view showing character and Kibo stats, Kibo factors, and equipment attributes](docs/images/build-overview.png)
 
-- Enable Damage Counter before signing in to capture the local player's
-  equipment inventory. The live **History** window shows when it arrives.
-  Teammate entries can display recorded stats by equipment slot and active set
+- Teammate entries can display recorded stats by equipment slot and active set
   bonuses even when the encounter lacks their item names. The Soul Essence can
   identify its level from recorded attributes and its grade from the equipped
   passive skill. Its portrait displays both values when available.
@@ -98,12 +65,39 @@ and starts on the selected encounter when it is available.
   starts at zero. **Totals** puts captured and game-reported damage on the same
   player row. Select a player to see any official character and Kibo totals.
 
-Character, Kibo, skill, equipment, and element portraits are embedded in the
-plugin DLL, so the release displays them without any extra files. To override an
-image, place a PNG with the same catalog-ID filename in an `icons` directory
-beside the DLL, for example `hero-101010.png`, `kibo-500185.png`,
-`essence-10122.png`, or `skill-10101012.png`. Local files take precedence over
-the embedded artwork, and built-in glyphs still cover any missing image.
+### History files
+
+**Export** writes an `.azurfight` ZIP with a UTF-8 `manifest.json`, `builds.jsonl`
+and `events.jsonl`. The export contains player names and observed build details.
+Field and actor IDs that use 64 bits are retained as decimal strings where needed.
+The manifest stores schema version 1, the capture range, catalog revision, and
+the observed damage summary. Event rows carry packet timestamps, sequences,
+directions and IDs. Build rows store the changed player snapshots at each
+timestamp. Capture completeness depends on the packets present in each recording.
+
+## Installation
+
+1. Install the Azur Promilia Plugin Platform. Damage Counter requires managed plugin manifest ABI version 1.
+2. Download the plugin's Windows ZIP and verify it against the release's `SHA256SUMS`. For a trusted ZIP, run `Unblock-File -LiteralPath .\AzurPromilia_Damage_Plugin-<version>-win-x64.zip` before extracting it. Substitute the downloaded version for `<version>`.
+3. Copy `AzurPromilia_Damage_Plugin.dll` into the platform's `plugins` directory or select it with **Add DLL…**. Stop the session and close the plugin windows before replacing an installed DLL.
+
+## Usage
+
+- Enable the plugin, then select **Start** for live capture or **Open replay…** for a saved capture. For live equipment data, enable the plugin before signing in. The live **History** window shows when it receives the local player's equipment inventory.
+- Select a player row and click **Details** to see sources, actions and targets, including enemies.
+- Use the arrow buttons to browse up to 32 encounters from the current session. Click **History** to open the saved archive. It starts on the selected encounter when that encounter is available.
+- Close the overlay to hide it. Uncheck and recheck the plugin to reopen it.
+
+For command-line replay, run this from the platform's installation directory.
+Replay outputs JSON summaries by default. Include `--plugin-windows` to open the overlay.
+
+```powershell
+.\AzurPromilia_PacketParser.exe --plugin AzurPromilia_Damage_Plugin --replay .\session.capture --plugin-windows
+```
+
+Replay older mixed-feed recordings to rebuild their totals.
+
+### Manage history
 
 The archive is stored in `%LOCALAPPDATA%\AzurPromilia\DamageCounter\History`.
 Set `AZUR_DAMAGE_HISTORY` in the launch environment to use another directory.
@@ -113,32 +107,53 @@ events. Interrupted captures are readable from their partial journals.
 Earlier archives may contain packed effect indexes. Replay the original packet
 capture to recover the buff IDs and hit-to-action links.
 
-When a target has server damage notices, the meter counts those hits. Its report
-keeps the battle-batch observations as estimates for that target. Targets without
-server notices use the battle-batch damage. Replay older mixed-feed recordings to
-rebuild their totals.
-
-To open History offline, use a standard-user PowerShell window in the parser's
-`dist` directory.
+To open **History** offline, run the following from the platform's installation
+directory in a standard-user PowerShell window.
 
 ```powershell
 'show' | .\AzurPacketPluginHost.exe .\plugins\AzurPromilia_Damage_Plugin.dll replay | Out-Null
 ```
 
-**Export** writes an `.azurfight` ZIP with a UTF-8 `manifest.json`, `builds.jsonl`
-and `events.jsonl`. Use **Open file** to view an exported encounter in the
-same desktop window. The export contains player names and observed build details.
-Field and actor IDs that use 64 bits are retained as decimal strings where needed.
-The manifest stores schema version 1, the capture range, catalog revision, and
-the observed damage summary. Event rows carry packet timestamps, sequences,
-directions and IDs. Build rows store the changed player snapshots at each
-timestamp. Capture completeness depends on the packets present in each recording.
+Use **Export** to save an encounter as an `.azurfight` file and **Open file** to view it.
 
+### Custom artwork
+
+Character, Kibo, skill, equipment, and element portraits are embedded in the
+plugin DLL, so the release displays them without any extra files. To override an
+image, place a PNG with the same catalog-ID filename in an `icons` directory
+beside the DLL, for example `hero-101010.png`, `kibo-500185.png`,
+`essence-10122.png`, or `skill-10101012.png`. Local files take precedence over
+the embedded artwork, and built-in glyphs still cover any missing image.
+
+## Build
+
+Use Windows x64, PowerShell, and the .NET Framework 4.x x64 compiler. Run these commands from the Damage Plugin repository root.
+
+```powershell
+.\build_plugin.ps1
+python -B .\release\package.py
+```
+
+The first command builds the DLL into `dist/`. Use `-DistributionDirectory` to specify a different destination. The second creates the Windows ZIP, matching source ZIP, and checksums in `dist/releases/<version>/`. The plugin builds independently using its included SDK and localization source. The platform repository owns the manifest contract. Update the included SDK snapshot for new manifest features and test the DLL against a compatible platform.
+
+### Tests
+
+Clone the platform repository beside the Damage Plugin, or set `AZUR_PARSER_SOURCE` to the directory that contains `analyze_capture.py`. Install the platform's pinned Protobuf dependency with the interpreter used for tests.
+
+```powershell
+$env:AZUR_PARSER_SOURCE = (Resolve-Path ..\AzurPromilia_PacketParser).Path
+python -m pip install -r (Join-Path $env:AZUR_PARSER_SOURCE 'requirements.txt')
+python -B -m unittest discover -s .\tests
+```
+
+The DLL includes the overlay, encounter model, name catalog and directional packet declarations.
 The model resolves names from captured player data, the embedded mainland and
 Japanese catalogs, and published regional names. `build_damage_catalog.py`
-regenerates the catalogs from the pinned client table export. See
-[Interface languages and game terminology](Localization/README.md).
-Use `python -B build_damage_catalog.py --build-labels` to refresh the Build
-page’s attribute, gear, Soul Essence and Star Gift labels alone.
+regenerates the catalogs from the pinned client table export. Run
+`python -B build_damage_catalog.py --build-equipment` to refresh the equipment
+catalog or `python -B build_damage_catalog.py --build-labels` to refresh the Build
+page's attribute, gear, Soul Essence and Star Gift labels.
+[Interface languages and game terminology](Localization/README.md)
+
 The overlay uses the compact damage bars of
 [Kagerou](https://github.com/hibiyasleep/kagerou) as a design reference.
