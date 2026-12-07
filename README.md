@@ -66,9 +66,6 @@ and starts on the selected encounter when it is available.
 
   ![Build view showing character and Kibo stats, Kibo factors, and equipment attributes](docs/images/build-overview.png)
 
-- To install the portrait element sprites in a local build, run
-  `python build_damage_catalog.py --install-element-icons "<parser install>/plugins/icons"`
-  from the Damage Counter directory. [Artwork mirror](https://ap-cbt3.csxylic.com/hero/)
 - Enable Damage Counter before signing in to capture the local player's
   equipment inventory. The live **History** window shows when it arrives.
   Teammate entries can display recorded stats by equipment slot and active set
@@ -101,11 +98,12 @@ and starts on the selected encounter when it is available.
   starts at zero. **Totals** puts captured and game-reported damage on the same
   player row. Select a player to see any official character and Kibo totals.
 
-For optional local game artwork, place PNG files in the `icons` directory
-beside the plugin DLL. The filename uses a catalog ID, for example
-`hero-101010.png`, `kibo-500185.png`, `essence-10122.png`, or `skill-10101012.png`.
-Soul Essence filenames use their catalog IDs. Character, Kibo, and action tiles
-have built-in glyphs for missing images.
+Character, Kibo, skill, equipment, and element portraits are embedded in the
+plugin DLL, so the release displays them without any extra files. To override an
+image, place a PNG with the same catalog-ID filename in an `icons` directory
+beside the DLL, for example `hero-101010.png`, `kibo-500185.png`,
+`essence-10122.png`, or `skill-10101012.png`. Local files take precedence over
+the embedded artwork, and built-in glyphs still cover any missing image.
 
 The archive is stored in `%LOCALAPPDATA%\AzurPromilia\DamageCounter\History`.
 Set `AZUR_DAMAGE_HISTORY` in the launch environment to use another directory.

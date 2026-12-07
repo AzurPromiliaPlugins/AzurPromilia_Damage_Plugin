@@ -9,6 +9,7 @@ README.md
 README.zh-CN.md
 THIRD_PARTY.md
 assets/AzurPromilia_Damage_Plugin.ico
+assets/icons.zip
 build-labels.json
 build_damage_catalog.py
 build_plugin.ps1

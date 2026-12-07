@@ -10,4 +10,4 @@ Regional publisher terminology is documented in the [language notes](Localizatio
 
 Kagerou informed the design of the compact damage bars. Damage Counter implements its window in C# WinForms. A source comparison found no matching implementation in the reviewed Kagerou sources. [Kagerou](https://github.com/hibiyasleep/kagerou)
 
-The optional artwork installer downloads regional game artwork for local use. Those files are excluded from release archives. [Artwork mirror](https://ap-cbt3.csxylic.com/hero/)
+The plugin embeds regional game artwork for character, Kibo, skill, equipment and element portraits, downloaded from the public artwork mirror. Game-derived artwork retains the publisher's rights. [Artwork mirror](https://ap-cbt3.csxylic.com/hero/)

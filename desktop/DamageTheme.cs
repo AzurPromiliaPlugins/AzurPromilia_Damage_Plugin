@@ -2,6 +2,7 @@ using System;
 using System.Drawing;
 using System.Globalization;
 using System.IO;
+using System.IO.Compression;
 using System.Windows.Forms;
 using System.Collections.Generic;
 
@@ -126,6 +127,24 @@ internal sealed class DamageIcons : IDisposable
     };
     private readonly Dictionary<string, Image> images = new Dictionary<string, Image>(StringComparer.Ordinal);
     private readonly string directory = IconDirectory();
+    private readonly Stream archiveStream;
+    private readonly ZipArchive archive;
+
+    public DamageIcons()
+    {
+        // The release embeds its artwork so it works without a separate icons folder.
+        var stream = typeof(DamageIcons).Assembly.GetManifestResourceStream("icons.zip");
+        if (stream == null) return;
+        try
+        {
+            archive = new ZipArchive(stream, ZipArchiveMode.Read);
+            archiveStream = stream;
+        }
+        catch (InvalidDataException)
+        {
+            stream.Dispose();
+        }
+    }
 
     private static string IconDirectory()
     {
@@ -155,8 +174,26 @@ internal sealed class DamageIcons : IDisposable
         catch (IOException) { }
         catch (UnauthorizedAccessException) { }
         catch (ArgumentException) { }
+        if (image == null) image = LoadFromArchive(key);
         images.Add(key, image);
         return image;
+    }
+
+    private Image LoadFromArchive(string key)
+    {
+        if (archive == null) return null;
+        try
+        {
+            var entry = archive.GetEntry(key + ".png");
+            if (entry == null || entry.Length > 1024 * 1024) return null;
+            using (var input = entry.Open())
+            using (var decoded = Image.FromStream(input, false, true))
+                if (decoded.Width <= 1024 && decoded.Height <= 1024) return new Bitmap(decoded);
+        }
+        catch (IOException) { }
+        catch (InvalidDataException) { }
+        catch (ArgumentException) { }
+        return null;
     }
 
     public void Draw(Graphics graphics, Rectangle box, string kind, string id, string label, Font font)
@@ -242,5 +279,7 @@ internal sealed class DamageIcons : IDisposable
     {
         foreach (var image in images.Values) if (image != null) image.Dispose();
         images.Clear();
+        if (archive != null) archive.Dispose();
+        else if (archiveStream != null) archiveStream.Dispose();
     }
 }
