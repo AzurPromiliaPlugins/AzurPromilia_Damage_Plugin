@@ -77,7 +77,7 @@ timestamp. Capture completeness depends on the packets present in each recording
 
 ## Installation
 
-1. Install the Azur Promilia Plugin Platform. Damage Counter requires managed plugin manifest ABI version 1.
+1. Install the [Azur Promilia Plugin Platform](https://github.com/AzurPromiliaPlugins/AzurPromilia_PacketParser). Damage Counter requires managed plugin manifest ABI version 1.
 2. Download the plugin's Windows ZIP and verify it against the release's `SHA256SUMS`. For a trusted ZIP, run `Unblock-File -LiteralPath .\AzurPromilia_Damage_Plugin-<version>-win-x64.zip` before extracting it. Substitute the downloaded version for `<version>`.
 3. Copy `AzurPromilia_Damage_Plugin.dll` into the platform's `plugins` directory or select it with **Add DLL…**. Stop the session and close the plugin windows before replacing an installed DLL.
 
