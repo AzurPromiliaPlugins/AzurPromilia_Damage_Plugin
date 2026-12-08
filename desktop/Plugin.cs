@@ -18,7 +18,14 @@ namespace AzurPacketPlugin
 
         public static string Describe()
         {
-            return PluginManifest.Describe(Assembly.GetExecutingAssembly(), "dps_plugin", false);
+            // The desktop reads its artwork and build catalogs directly from the DLL.
+            // Only send resources used by the Python model through the host descriptor.
+            return PluginManifest.Describe(Assembly.GetExecutingAssembly(), "dps_plugin", false, new[]
+            {
+                "dps_plugin.py", "combat_builds.py", "combat_history.py", "damage_encounters.py",
+                "damage_packets.py", "local_text.py", "damage-names.json", "damage-names.ja.json",
+                "publisher-names.tsv", "interface.tsv",
+            });
         }
 
         public static void Run(bool live)

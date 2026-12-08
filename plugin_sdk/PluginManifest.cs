@@ -8,14 +8,17 @@ namespace AzurPacketPlugin
 {
     internal static class PluginManifest
     {
-        public static string Describe(Assembly assembly, string model, bool defaultWindow)
+        public static string Describe(Assembly assembly, string model, bool defaultWindow,
+            IEnumerable<string> resourceNames = null)
         {
             var resources = new Dictionary<string, string>();
-            foreach (var name in assembly.GetManifestResourceNames())
+            foreach (var name in resourceNames ?? assembly.GetManifestResourceNames())
             {
                 using (var input = assembly.GetManifestResourceStream(name))
                 using (var buffer = new MemoryStream())
                 {
+                    if (input == null)
+                        throw new InvalidOperationException("Missing plugin model resource: " + name);
                     input.CopyTo(buffer);
                     resources.Add(name, Convert.ToBase64String(buffer.ToArray()));
                 }

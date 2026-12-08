@@ -31,3 +31,20 @@ jobs:
               $digest, $name = $entry -split '  ', 2
               if ((Get-FileHash (Join-Path $release.FullName $name)).Hash -ne $digest) { throw "Hash mismatch for $name" }
           }
+      - name: Check the packaged plugin descriptor
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $zip = @(Get-ChildItem -Path dist/releases/*/*-win-x64.zip)
+          if ($zip.Count -ne 1) { throw 'Expected one Windows archive.' }
+          $folder = Join-Path $env:RUNNER_TEMP 'damage-plugin-descriptor'
+          Expand-Archive -LiteralPath $zip[0].FullName -DestinationPath $folder
+          $assembly = [Reflection.Assembly]::LoadFrom((Join-Path $folder 'AzurPromilia_Damage_Plugin.dll'))
+          $entry = $assembly.GetType('AzurPacketPlugin.Entry', $true)
+          $manifest = $entry.GetMethod('Describe').Invoke($null, $null) | ConvertFrom-Json
+          if ($manifest.version -ne 1 -or $manifest.model -ne 'dps_plugin' -or -not $manifest.resources.'dps_plugin.py') {
+              throw 'The descriptor does not contain the Damage Plugin model.'
+          }
+          if ($manifest.resources.'icons.zip' -or 'icons.zip' -cnotin $assembly.GetManifestResourceNames()) {
+              throw 'The artwork pack must be embedded in the DLL and kept out of the model descriptor.'
+          }
