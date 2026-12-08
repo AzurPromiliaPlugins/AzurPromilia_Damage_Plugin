@@ -5,8 +5,8 @@ LICENSE
 Localization/LocalText.cs
 Localization/README.md
 Localization/local_text.py
+README.en-US.md
 README.md
-README.zh-CN.md
 THIRD_PARTY.md
 assets/AzurPromilia_Damage_Plugin.ico
 assets/icons.zip
@@ -37,8 +37,8 @@ equipment-catalog.json
 interface.tsv
 plugin_sdk/PluginManifest.cs
 publisher-names.tsv
+release/README.en-US.md
 release/README.md
-release/README.zh-CN.md
 release/Version.cs
 release/package.py
 release/source-files.txt
