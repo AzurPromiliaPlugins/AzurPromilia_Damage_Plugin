@@ -2,6 +2,8 @@
 
 **简体中文** · [English (US)](README.en-US.md)
 
+[![总下载量](https://img.shields.io/github/downloads/AzurPromiliaPlugins/AzurPromilia_Damage_Plugin/total.svg)](https://github.com/AzurPromiliaPlugins/AzurPromilia_Damage_Plugin/releases)
+
 ## 简介
 
 伤害统计是《蓝色星原：旅谣》插件平台的插件。悬浮窗按伤害为玩家排名，将每名玩家的角色、奇波以及能够识别归属的召唤物合并为一行。通过战斗历史可回顾养成配置、动作时机和增益覆盖情况。
