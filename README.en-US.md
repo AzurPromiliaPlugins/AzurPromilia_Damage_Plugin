@@ -6,7 +6,7 @@
 
 ## Description
 
-Damage Counter is a plugin for the Azur Promilia Plugin Platform. The overlay ranks players by damage and groups each player's characters, Kibos and identified summons into one row. Saved encounters let you review builds, action timing and buff coverage.
+Damage Counter is a plugin for the [Azur Promilia Plugin Platform](https://github.com/AzurPromiliaPlugins/AzurPromilia_PacketParser). The overlay ranks players by damage and groups each player's characters, Kibos and identified summons into one row. Saved encounters let you review builds, action timing and buff coverage.
 
 [Build screenshot](docs/images/build-overview.png) · [Timeline screenshot](docs/images/combat-timeline.png)
 
